@@ -1,0 +1,23 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/HR.API/bin/Debug/net8.0
+/HR.API/obj
+/HR.Core/bin/Debug/net8.0
+/HR.Core/obj
+/HR.Infrastructure/bin/Debug/net8.0
+/HR.Infrastructure/obj
+/HR.IoC/bin/Debug/net8.0
+/HR.IoC/obj
+/HR.Shared/bin/Debug/net8.0
+/HR.Shared/obj
+/HR.API/bin/Release/net8.0
+/HR.Core/bin/Release/net8.0
+/HR.Infrastructure/bin/Release/net8.0
+/HR.IoC/bin/Release/net8.0
+/HR.Shared/bin/Release/net8.0
+/HR.Infrastructure/Migrations/HRDb/HRDbContextModelSnapshot.cs
+/HR.Infrastructure/Migrations/LoggingDbContextModelSnapshot.cs
+/HR.Infrastructure/Migrations/HRDbContextModelSnapshot.cs
